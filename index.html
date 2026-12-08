@@ -65,6 +65,7 @@
         .hero {
             position: relative;
             height: 30vh;
+            min-height: 240px;
             background: var(--primary);
             overflow: hidden;
         }
@@ -74,7 +75,15 @@
             object-fit: cover;
             opacity: 0.8;
         }
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(rgba(10,25,47,0.35), rgba(10,25,47,0.6));
+        }
         .hero-text {
+            z-index: 1;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.6);
             position: absolute;
             top: 50%;
             left: 50%;
@@ -82,6 +91,10 @@
             color: white;
             text-align: center;
             width: 90%;
+        }
+        .hero-text p {
+            font-size: 1.15rem;
+            margin: 10px 0 0;
         }
         .hero-text h1 {
             font-size: 2.5rem;
@@ -280,5 +293,3 @@
 
 </body>
 </html>
-
-
