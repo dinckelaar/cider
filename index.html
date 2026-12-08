@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ambachtelijke Friese cider | Wijnmakerij Maurits van Dinckelaar</title>
     <link rel="canonical" href="https://dinckelaar.nl/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="nl_NL">
     <meta property="og:url" content="https://dinckelaar.nl/">
@@ -126,24 +129,9 @@
             text-align: center;
             font-size: 1.1rem;
         }
-        .kenmerken {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 30px;
-        }
-        .kenmerk {
-            border-top: 2px solid var(--gold);
-            padding-top: 18px;
-        }
-        .kenmerk h3 {
-            color: var(--accent);
-            font-size: 1.15rem;
-            margin: 0 0 8px;
-        }
-        .kenmerk p {
-            margin: 0;
-            font-size: 0.98rem;
-            line-height: 1.65;
+        .tekst {
+            max-width: 700px;
+            margin: 0 auto 1.2em;
         }
         .band {
             background: #f0eee9;
@@ -159,7 +147,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
-            margin-top: 60px;
+            margin-top: 50px;
         }
         .bottle-card {
             background: white;
@@ -178,6 +166,18 @@
             text-align: center;
             padding: 60px 20px;
             margin-top: 80px;
+        }
+        .slowfood {
+            padding-bottom: 0;
+        }
+        .slowfood .tekst a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+        }
+        .slowfood .tekst a:hover {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
         }
         footer a {
             color: var(--gold);
@@ -208,7 +208,7 @@
     <img src="img/hero.jpeg" alt="Friese Boomgaard">
     <div class="hero-text">
         <h1>Ambachtelijke Friese Cider</h1>
-        <p>Geduld, traditie en de kracht van de natuur.</p>
+        <p>Mousserende cider van Fries fruit, met geduld gemaakt in Leeuwarden.</p>
     </div>
 </div>
 
@@ -216,15 +216,15 @@
     <div class="grid">
         <div>
             <h2>Onze Filosofie</h2>
-            <p>Bij Wijnmakerij Maurits van Dinckelaar geloven we in minimale interventie. Onze cider ontstaat door wilde vergisting van onbespoten Fries fruit, zonder haast.</p>
-            <p>Het resultaat is een eerlijke, droge cider die de ziel van het Friese landschap weerspiegelt.</p>
+            <p>Wij maken cider met zo min mogelijk ingrepen. Het fruit komt onbespoten van de boom, de gisting begint met de wilde gisten die er van nature op zitten, en daarna krijgt de cider de tijd die hij nodig heeft.</p>
+            <p>Zo ontstaat een droge cider waarin het fruit herkenbaar blijft.</p>
         </div>
         <img src="img/fruit.jpg" alt="Vers geoogst fruit">
     </div>
 
     <div style="text-align: center; margin: 60px 0;">
         <img src="img/glas.jpeg" alt="Glas mousserende Friese cider" loading="lazy" style="max-width: 40%; border-radius: 2px;">
-        <p><em>De perfecte balans tussen fruitigheid en de karakteristieke zuren.</em></p>
+        <p><em>Droog en fris, gedragen door de zuren van de appel.</em></p>
     </div>
 </section>
 
@@ -232,25 +232,8 @@
 
 <section>
     <h2>Ons Fruit</h2>
-    <p class="intro">Goede cider begint in de boomgaard. Al ons fruit is onbespoten en komt uit Friesland. Voor een kleine selectie ciders gebruiken we naast appels ook peren en kweeperen.</p>
-    <div class="kenmerken">
-        <div class="kenmerk">
-            <h3>Onbespoten</h3>
-            <p>We werken uitsluitend met onbespoten fruit.</p>
-        </div>
-        <div class="kenmerk">
-            <h3>Uit Friesland</h3>
-            <p>Geplukt in kleine boomgaarden en particuliere tuinen, verspreid over Friesland.</p>
-        </div>
-        <div class="kenmerk">
-            <h3>Half- en hoogstam</h3>
-            <p>Het fruit komt van halfstam- en hoogstambomen.</p>
-        </div>
-        <div class="kenmerk">
-            <h3>Veel rassen</h3>
-            <p>Een grote variëteit aan appelrassen, waaronder oude rassen en echte ciderappels.</p>
-        </div>
-    </div>
+    <p class="tekst">Ons fruit groeit in Friesland, in kleine boomgaarden en in de tuinen van particulieren. Het komt van halfstam- en hoogstambomen en wordt niet bespoten.</p>
+    <p class="tekst">Daardoor werken we met een grote verscheidenheid aan appels: oude rassen naast echte ciderappels. Voor een enkele cider komen daar peren of kweeperen bij.</p>
 </section>
 
 <section>
@@ -258,7 +241,7 @@
         <img src="img/geschiedenis.jpg" alt="Historie van Maurits van Dinckelaar" loading="lazy">
         <div>
             <h2>Historie</h2>
-            <p>De naam Maurits van Dinckelaar voert terug naar de 17e eeuw. Als officier bij de Friesche Garde diende hij de Friese Nassau's in Leeuwarden. Diezelfde standvastigheid en trots vormen de basis voor onze wijnmakerij.</p>
+            <p>De wijnmakerij draagt de naam van Maurits van Dinckelaar, die in de 17e eeuw als officier bij de Friesche Garde de Friese Nassaus in Leeuwarden diende.</p>
         </div>
     </div>
 </section>
@@ -266,39 +249,27 @@
 <section class="band">
     <div class="band-inner">
         <h2>Het Proces</h2>
-        <p class="intro">In de kelder doen we zo weinig mogelijk. De gisten, de kou en de tijd doen het werk.</p>
-        <div class="kenmerken">
-            <div class="kenmerk">
-                <h3>Wilde gisten</h3>
-                <p>Vergisting met wilde, natuurlijke gisten of met biologische gisten.</p>
-            </div>
-            <div class="kenmerk">
-                <h3>Koele vergisting</h3>
-                <p>Onze ciders vergisten koel en in hun eigen tempo.</p>
-            </div>
-            <div class="kenmerk">
-                <h3>Bubbels uit de fles</h3>
-                <p>De mousse ontstaat in de fles zelf: volgens de méthode ancestrale of de méthode traditionnelle.</p>
-            </div>
-            <div class="kenmerk">
-                <h3>Minimaal sulfiet</h3>
-                <p>We gebruiken zo min mogelijk sulfiet.</p>
-            </div>
-        </div>
+        <p class="tekst">In de kelder laten we het werk zoveel mogelijk aan het fruit over. De gisting begint met wilde gisten of met biologische gist en verloopt koel en rustig.</p>
+        <p class="tekst">De bubbels ontstaan in de fles zelf. Bij de méthode ancestrale bottelen we de cider terwijl hij nog gist, zodat het laatste koolzuur in de fles blijft. Bij de méthode traditionnelle gist de cider eerst volledig uit en volgt een tweede gisting op fles, zoals bij champagne. Sulfiet voegen we alleen toe waar het echt nodig is.</p>
 
         <div class="bottles-grid">
             <div class="bottle-card">
                 <img src="img/riddling-rack.jpeg" alt="Flessen cider op een pupitre, rijping op de gist" loading="lazy">
-                <h3>Rijping sur lie</h3>
-                <p>Onze ciders rusten langdurig op hun eigen gist ('sur lie') voor een verfijnde mousse en diepgang.</p>
+                <h3>Rijping op de gist</h3>
+                <p>Na de tweede gisting rusten de flessen lange tijd op hun eigen gist. Dat maakt de bubbels fijner en de smaak voller.</p>
             </div>
             <div class="bottle-card">
                 <img src="img/flessen.jpg" alt="Flessen cider van Wijnmakerij Maurits van Dinckelaar" loading="lazy">
-                <h3>Karakter &amp; Structuur</h3>
-                <p>Elke fles is genummerd en vertelt het verhaal van het oogstjaar. Ongefilterd en vol leven.</p>
+                <h3>Genummerd en ongefilterd</h3>
+                <p>Iedere fles draagt een nummer. We filteren de cider niet; een licht depot is daarom heel gewoon.</p>
             </div>
         </div>
     </div>
+</section>
+
+<section class="slowfood">
+    <h2>Slow Food Cider</h2>
+    <p class="tekst">Wij hebben het manifest van de <a href="https://www.slowfood.com/thematic-network/slow-food-cider-coalition/" rel="noopener" target="_blank">Slow Food Cider Coalition</a> ondertekend. Daarmee verbinden we ons aan cider van lokaal fruit en puur sap, zonder concentraat, houtsnippers of tannine-extracten, en met niet meer sulfiet dan bij biologische wijn is toegestaan.</p>
 </section>
 
 <footer>
@@ -309,3 +280,5 @@
 
 </body>
 </html>
+
+
